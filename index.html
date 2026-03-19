@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="Author" content="Danger">
+    <meta name="description" content="Responsive Personal Portfolio">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+
+<body class="scroll-smooth overflow-x-hidden">
+    <header class="bg-white/50  my-4 mt-0 pt-4 flex md:flex-row lg:flex-row justify-around sticky top-0 ">
+        <h1 class="bg-linear-to-r from-blue-500 to-violet-400 text-transparent bg-clip-text text-3xl font-extrabold">Kamalesh
+            M</h1>
+        <nav class="hidden md:font-semibold md:flex md:gap-6">
+            <a href="#home" class="hover:text-blue-400 transition">Home</a>
+            <a href="#about" class="hover:text-blue-400 transition">About</a>
+            <a href="#projects" class="hover:text-blue-400 transition">Projects</a>
+            <a href="#skills" class="hover:text-blue-400 transition">Skills</a>
+            <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <!-- hero section -->
+        <section id="home" class="min-h-screen py-24  bg-linear-to-r from-blue-500 to-violet-400 min-w-[320px] lg:min-w-full md:min-w-3xl ">
+            <div class="pt-10 flex flex-col justify-center items-center gap-10 mx-auto">
+                <div class="w-44 h-44 border-4 border-violet-500 border-solid rounded-[50%] overflow-hidden">
+                    <img src="random-1.webp" alt="profile-image" width="150" height="150"
+                        class=" w-full h-auto object-fill">
+                </div>
+                <h2 class="font-bold text-4xl lg:text-6xl text-white">Hi,I'm <span
+                        class="bg-amber-400 text-transparent bg-clip-text">Kamalesh M</span></h2>
+                <p class="text-xl p-4 lg:text-2xl text-white font-semibold">Frontend Developer passionate about crafting
+                    responsive,<br> modern web experiences with HTML, CSS & Tailwind CSS</p>
+                <div>
+                    <a href="#projects"
+                        class="mr-2 rounded-4xl border-2  border-white outline-none border-solid bg-white font-semibold text-black p-4 px-6 shadow-xl hover:shadow-2xl hover:-translate-y-1 transform transition-all duration-300">view
+                        Projects<a>
+                            <a href="#contact"
+                                class="font-semibold rounded-4xl border-2 border-solid border-white text-white p-4 px-6 hover:text-black hover:bg-white hover:shadow-2xl">Contact
+                                Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+
+        <section id="about" class="py-24 mx-auto">
+            <h2 class="text-center mb-16 text-5xl">About Me</h2>
+            <div class="mx-[80px] grid grid-cols-1  md:grid-cols-2 lg:grid-cols-2 gap-20 lg:gap-24 items-center">
+                <div class="flex flex-col gap-10">
+                    <p>
+                        I'm a detail-oriented frontend developer from Tiruppur, Tamil Nadu, currently mastering
+                        modern
+                        web technologies. With strong foundations in HTML5, CSS3, and Tailwind CSS, I create
+                        pixel-perfect, responsive designs that work beautifully across all devices.
+                    </p>
+                    <p>
+                        Currently building my MERN stack skills and exploring freelancing opportunities. Passionate
+                        about clean code, accessibility, and performance optimization.
+                    </p>
+                    <div class="flex flex-col gap-3  md:gap-2 md:flex-row lg:flex-row lg:justify-between">
+                        <div class="bg-blue-200 p-5 rounded-2xl text-center">
+                            <p>25+</p>
+                            <p>projects</p>
+                        </div>
+                        <div class="bg-pink-200 p-5 rounded-2xl text-center">
+                            <p>100%</p>
+                            <p>Responsive</p>
+                        </div>
+                        <div class="bg-green-200 p-5 rounded-2xl text-center">
+                            <p>3.5h</p>
+                            <p>Daily Practice</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-60 md:h-80 lg:h-80">
+                    <img src="random-1.webp" alt="profile-image" width="300" height="150"
+                        class="h-full w-[80%] object-fill object-top rounded-2xl md:h-[80%] lg:h-full">
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects -->
+
+        <section id="projects" class="mx-auto py-24 bg-gray-100">
+            <h2 class="font-semibold text-center text-3xl mb-20 ">Featured Projects</h2>
+            <div class="w-full flex justify-center">
+                <div class=" grid sm:grid-cols-1 gap-12 md:grid-cols-2 md:h-auto  lg:grid-cols-3">
+                    <div
+                        class=" group bg-white rounded-2xl h-auto w-80 shadow-xl hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300 overflow-hidden">
+
+                        <div class="h-44 w-80 ">
+                            <img src="portfolio.webp" alt="Personal_portfolio" width="100" height="100"
+                                class="h-full w-full rounded-t-2xl group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div
+                            class="m-2 p-4 text-xl flex flex-col gap-4 group-hover:scale-110 transition-transform duration-500">
+                            <h3 class="font-semibold text-center">Responsive Portfolio</h3>
+                            <p class="font-light text-[1rem]">A modern portfolio showcasing frontend skills using HTML,
+                                CSS, and
+                                Tailwind CSS with full
+                                responsive design.</p>
+                            <div class="flex gap-1">
+                                <div class="bg-pink-200 rounded-2xl">
+                                    <span class="p-2 text-pink-500">HTML</span>
+                                </div>
+                                <div class="bg-green-200 rounded-2xl">
+                                    <span class="p-2 text-green-500">Tailwind</span>
+                                </div>
+                                <div class="bg-blue-200 rounded-2xl">
+                                    <span class="p-2 text-blue-500">Responsive</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class=" group overflow-hidden bg-white rounded-2xl h-auto w-80 shadow-xl hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300">
+                        <div class="h-44 w-80">
+                            <img src="photo_gallery.webp" alt="photo_gallery" width="100" height="100"
+                                class="h-full w-full rounded-t-2xl group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div
+                            class="m-2 p-4 text-xl flex flex-col gap-4 group-hover:scale-110 transition-transform duration-500">
+                            <h3 class="font-semibold text-center">Photo Gallery</h3>
+                            <p class="font-light text-[1rem]">Interactive photo gallery using CSS Grid, Flexbox, and
+                                advanced
+                                responsive image techniques.</p>
+                            <div class="flex gap-1">
+                                <div class="bg-pink-200 rounded-2xl">
+                                    <span class="p-2 text-pink-500">CSS Grid</span>
+                                </div>
+                                <div class="bg-green-200 rounded-2xl">
+                                    <span class="p-2 text-green-500">Flexbox</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class=" group overflow-hidden bg-white rounded-2xl h-auto w-80 shadow-xl hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300">
+                        <div class="h-44 w-80">
+                            <img src="landing_page.webp" alt="Personal_portfolio" width="100" height="100"
+                                class="h-full w-full rounded-t-2xl group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div
+                            class="m-2 p-4 text-xl flex flex-col gap-4 group-hover:scale-110 transition-transform duration-500">
+                            <h3 class="font-semibold text-center">Responsive Portfolio</h3>
+                            <p class="font-light text-[1rem]">High-converting landing page with hero animations,
+                                testimonials, and
+                                call-to-action sections.</p>
+                            <div class="flex gap-1">
+                                <div class="bg-pink-200 rounded-2xl">
+                                    <span class="p-2 text-pink-500">Animations</span>
+                                </div>
+                                <div class="bg-green-200 rounded-2xl">
+                                    <span class="p-2 text-green-500">Hero</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--  skill Mastery -->
+
+        <section id="skills" class=" px-10 mx-auto mb-10">
+            <h2 class="mx-auto text-center text-3xl font-semibold p-10">Skills Mastery</h2>
+            <div class="w-full grid grid-cols-1 lg:grid-cols-2 items-center justify-center gap-16 text-xl ">
+                <div class="flex flex-col gap-y-10">
+                    <h3>Frontend Technologies</h3>
+                    <div class="flex flex-col">
+                        <div class="flex justify-between mb-1">
+                            <span>HTML5</span>
+                            <span>100%</span>
+                        </div>
+                        <div class="bg-gray-200 h-3 rounded-full overflow-hidden">
+                                <div class="bg-gradient-to-r from-blue-500 to-blue-600 h-3 rounded-full w-full animate-pulse"></div>
+                            </div>
+                        <div class="flex justify-between mb-1 mt-6">
+                            <span>CSS3/Tailwind</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="bg-gray-200 h-3 rounded-full overflow-hidden">
+                                <div class="bg-gradient-to-r from-red-500 to-red-600 h-3 rounded-full w-[95%] animate-pulse"></div>
+                            </div>
+                        <div class="flex justify-between mb-1 mt-6">
+                            <span>Responsive Design</span>
+                            <span>98%</span>
+                        </div>
+                        <div class="bg-gray-200 h-3 rounded-full overflow-hidden">
+                                <div class="bg-gradient-to-r from-green-500 to-green-600 h-3 rounded-full w-[98%] animate-pulse"></div>
+                            </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6">
+                    <div class="bg-blue-200 w-[70%] p-5 rounded-2xl hover:bg-blue-400 text-center flex flex-col gap-3 md:w-full mx-auto">
+                        <p>🎨</p>
+                        <h4>UI/UX Design</h4>
+                        <p class="text-lg font-light">Pixel-perfect layouts</p>
+                    </div>
+                    <div class="bg-green-200 w-[70%] p-5 rounded-2xl hover:bg-green-400 text-center flex flex-col gap-3 md:w-full mx-auto">
+                       <p>⚡</p>
+                        <h4>Performance</h4>
+                        <p class="text-lg font-light">Optimized loading</p>
+                    </div>
+                    <div class="bg-pink-200 w-[70%] p-5 rounded-2xl hover:bg-pink-400 text-center flex flex-col gap-3 md:w-full mx-auto">
+                        <p>♿</p>
+                        <h4>Accessibility</h4>
+                        <p class="text-lg font-light">WCAG compliant</p>
+                    </div>
+                    <div class="bg-red-200 w-[70%] p-5 rounded-2xl hover:bg-red-400 text-center flex flex-col gap-3 md:w-full mx-auto">
+                        <p>📱</p>
+                        <h4>Mobile First</h4>
+                        <p class="text-lg font-light">All devices covered</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- contact section -->
+         <section id="contact" class="py-10 md:py-16 lg:py-16 bg-linear-to-r from-blue-500 to-violet-400">
+              <h2 class="text-4xl text-center text-white my-10 pt-10">Let's Work Togrther</h2>
+              <p class="text-2xl text-center text-white mb-10">Ready for your next web project? Send a message and let's create <br>something amazing!</p>
+                <form action="https://httpbin.org/post" method="post" class="flex flex-col items-center justify-center gap-y-7">
+                    <input type="text" name="name" placeholder="YourName" required class="border-2 border-white rounded-2xl p-4 bg-white font-semibold min-w-80 lg:w-[40%] hover:opacity-90 focus:ring-4 focus:ring-purple-700 focus:outline-none text-xl">
+                    <input type="email" name="email" placeholder="your@email.com" required class="border-2 border-white rounded-2xl p-4 bg-white font-semibold min-w-80 lg:w-[40%] hover:opacity-90 focus:ring-4 focus:ring-purple-700 focus:outline-none text-xl">
+                    <textarea name="message" placeholder="Tell me about your project..." required class="border-2 border-white rounded-2xl p-4 bg-white font-semibold min-w-80 lg:w-[40%] hover:opacity-90 focus:ring-4 focus:ring-purple-700 focus:outline-none text-xl"></textarea>
+                    <input type="submit" value="send message" class="border-2  border-white rounded-2xl p-4 bg-white font-semibold min-w-80 lg:w-[40%] shadow-xl hover:-translate-y-2 transform transition duration-300 hover:shadow-2xl text-2xl">
+                </form>
+                <div class="flex justify-center align-middle gap-x-6 lg:gap-x-10 mt-10 text-2xl">
+                    <div class="bg-white/20 rounded-full p-4 hover:opacity-90 hover:-translate-y-1 transform transition duration-300"><a href="#home">📧</a></div>
+                    <div class="bg-white/20 rounded-full p-4 hover:opacity-90 hover:-translate-y-1 transform transition duration-300"><a href="#home">💼</a></div>
+                    <div class="bg-white/20 rounded-full p-4 hover:opacity-90 hover:-translate-y-1 transform transition duration-300"><a href="#home">🐦</a></div>
+                    <div class="bg-white/20 rounded-full p-4 hover:opacity-90 hover:-translate-y-1 transform transition duration-300"><a href="#home">📱</a></div>
+                </div>
+         </section>
+    </main>
+    <footer class="bg-black text-white text-center py-10 text-lg lg:text-xl md:text-lg">
+          <p>&copy;2025 Kamalesh M. Built with HTML, CSS & Tailwind CSS. Made in Tiruppur, India.</p>
+    </footer>
+</body>
+
+</html>
